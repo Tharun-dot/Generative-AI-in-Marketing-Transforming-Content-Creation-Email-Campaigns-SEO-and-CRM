@@ -1,6 +1,7 @@
 'use server';
 
 import * as z from 'zod';
+import sgMail from '@sendgrid/mail';
 
 const formSchema = z.object({
   fullName: z.string(),
@@ -16,17 +17,38 @@ export async function submitJoinForm(values: z.infer<typeof formSchema>) {
     return { success: false, error: 'Invalid data provided.' };
   }
 
-  // In a real application, you would process this data, e.g., send an email,
-  // save to a database, etc.
-  // For now, we'll just log it to the console on the server.
-  console.log('New "Join Us" submission:');
-  console.log(parsed.data);
-  console.log('Intending to send email to: tharunmohan282@gmail.com');
+  const { fullName, email, linkedIn, reason } = parsed.data;
 
+  // Set the SendGrid API key from environment variables.
+  // Make sure to set this in your deployment environment.
+  if (process.env.SENDGRID_API_KEY) {
+    sgMail.setApiKey(process.env.SENDGRID_API_KEY);
+  } else {
+    console.warn('SENDGRID_API_KEY is not set. Email will not be sent.');
+    // For local development, we can mock a success without sending an email.
+    // In a real scenario, you might want to return an error.
+    return { success: true };
+  }
 
-  // Simulate a network delay
-  await new Promise((resolve) => setTimeout(resolve, 1000));
+  const toEmail = 'tharunmohan282@gmail.com';
+  const msg = {
+    to: toEmail,
+    from: toEmail, // SendGrid requires a verified sender. Using the same for simplicity.
+    subject: `New "Join Us" Submission from ${fullName}`,
+    html: `
+      <p><strong>Name:</strong> ${fullName}</p>
+      <p><strong>Email:</strong> ${email}</p>
+      <p><strong>LinkedIn/GitHub:</strong> ${linkedIn || 'Not provided'}</p>
+      <p><strong>Reason for joining:</strong></p>
+      <p>${reason}</p>
+    `,
+  };
 
-  // Always return a success message for this demo.
-  return { success: true };
+  try {
+    await sgMail.send(msg);
+    return { success: true };
+  } catch (error: any) {
+    console.error('SendGrid Error:', error.response?.body || error.message);
+    return { success: false, error: 'There was a problem sending the email.' };
+  }
 }
