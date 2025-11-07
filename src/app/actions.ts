@@ -21,6 +21,8 @@ export async function submitJoinForm(values: z.infer<typeof formSchema>) {
   // For now, we'll just log it to the console on the server.
   console.log('New "Join Us" submission:');
   console.log(parsed.data);
+  console.log('Intending to send email to: tharunmohan282@gmail.com');
+
 
   // Simulate a network delay
   await new Promise((resolve) => setTimeout(resolve, 1000));
