@@ -84,6 +84,12 @@ type TeamMember = {
 
 export const teamMembers: TeamMember[] = [
   {
+    name: 'Tharun Kumar H',
+    role: 'AI Developer',
+    image: PlaceHolderImages.find((img) => img.id === 'person-4')!,
+    email: 'tharunmohan282@gmail.com',
+  },
+  {
     name: 'Rohit Surya K.S',
     role: 'AI Researcher',
     image: PlaceHolderImages.find((img) => img.id === 'person-1')!,
@@ -100,12 +106,6 @@ export const teamMembers: TeamMember[] = [
     role: 'Data Science Specialist',
     image: PlaceHolderImages.find((img) => img.id === 'person-3')!,
     email: 'iamshakthirohith@gmail.com',
-  },
-  {
-    name: 'Tharun Kumar H',
-    role: 'AI Developer',
-    image: PlaceHolderImages.find((img) => img.id === 'person-4')!,
-    email: 'tharunmohan282@gmail.com',
   },
   {
     name: 'Dr. P. Shobha Rani',
