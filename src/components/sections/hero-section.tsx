@@ -14,9 +14,6 @@ export function HeroSection() {
     <section
       id="hero"
       className="relative w-full min-h-screen flex items-center justify-center section-padding overflow-hidden"
-      style={{
-        background: 'animated-gradient(#ffffff, #f5f7fa)',
-      }}
     >
       <div className="absolute inset-0 bg-grid-pattern opacity-20 [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
       <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center text-center md:text-left">

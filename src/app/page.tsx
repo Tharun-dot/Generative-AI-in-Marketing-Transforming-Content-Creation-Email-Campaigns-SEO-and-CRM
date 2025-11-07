@@ -8,7 +8,7 @@ import { TeamSection } from '@/components/sections/team-section';
 
 export default function Home() {
   return (
-    <main className="flex flex-col items-center">
+    <main className="flex flex-col items-center w-full">
       <HeroSection />
       <AboutSection />
       <ApplicationsSection />
