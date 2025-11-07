@@ -5,7 +5,7 @@ import { Bot } from 'lucide-react';
 
 export function Footer() {
   return (
-    <footer className="w-full bg-card border-t border-border">
+    <footer className="w-full bg-foreground text-background">
       <div className="container mx-auto px-6 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
@@ -15,7 +15,7 @@ export function Footer() {
             </span>
           </div>
           <p className="text-sm text-center text-muted-foreground">
-            © 2025 GenAI in Marketing — R.M.K Engineering College AI & DS Team
+            © 2025 Generative AI in Marketing — Created by R.M.K Engineering College AI & Data Science Team
           </p>
           <div className="flex items-center gap-2">
             {footerLinks.map((item) => (

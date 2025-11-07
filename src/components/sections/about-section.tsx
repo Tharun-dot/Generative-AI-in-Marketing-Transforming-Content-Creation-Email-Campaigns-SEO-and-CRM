@@ -5,7 +5,7 @@ import { CheckCircle2 } from 'lucide-react';
 
 export function AboutSection() {
   const aboutImage = PlaceHolderImages.find(
-    (img) => img.id === 'neural-network-digital-marketing-3d'
+    (img) => img.id === 'ai-marketing-hologram'
   );
 
   return (
@@ -13,14 +13,13 @@ export function AboutSection() {
       <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
         <div className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">
-            A Smarter Way to Market
+            What We Do
           </h2>
           <p className="text-muted-foreground">
-            Generative AI is rewriting the rules of marketing. Our project
-            explores how models like GPT can generate human-level marketing
-            content, predict consumer behavior, and deliver personalized
-            experiences at scale. By blending data, creativity, and ethics,
-            we’re pioneering the future of AI-driven marketing ecosystems.
+            Generative AI transforms marketing by automating content creation, optimizing SEO, and predicting customer needs. Our initiative explores how AI can enhance creativity rather than replace it — merging data, emotion, and intelligence to produce human-level engagement at scale.
+          </p>
+          <p className="text-muted-foreground font-medium">
+            Our mission is to build transparent, ethical, and high-performing AI systems that empower marketers, not replace them.
           </p>
           <ul className="space-y-4">
             {aboutFeatures.map((feature, index) => (

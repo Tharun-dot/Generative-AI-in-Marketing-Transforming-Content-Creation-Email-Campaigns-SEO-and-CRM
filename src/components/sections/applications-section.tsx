@@ -75,10 +75,10 @@ export function ApplicationsSection() {
   };
 
   return (
-    <section id="applications" className="w-full section-padding">
+    <section id="applications" className="w-full section-padding bg-secondary">
       <div className="container mx-auto text-center">
         <h2 className="text-3xl md:text-4xl font-bold font-headline mb-4">
-          Core Applications
+          Applications of GenAI in Marketing
         </h2>
         <p className="max-w-2xl mx-auto text-muted-foreground mb-12">
           Explore how Generative AI is revolutionizing key areas of marketing.

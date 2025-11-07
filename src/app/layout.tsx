@@ -6,9 +6,9 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'GenAI Marketing Revolution',
+  title: 'Generative AI in Marketing',
   description:
-    'Redefining Marketing with Generative AI. Personalization. Automation. Intelligence.',
+    'Transforming marketing through intelligent automation, ethical personalization, and AI-powered content creation.',
 };
 
 export default function RootLayout({
@@ -26,14 +26,13 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&family=JetBrains+Mono:wght@400&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=SF+Pro+Display:wght@400;700&family=JetBrains+Mono:wght@400&display=swap"
           rel="stylesheet"
         />
       </head>
       <body
         className={cn(
-          'font-body antialiased bg-background',
-          process.env.NODE_ENV === 'development' ? 'debug-screens' : ''
+          'font-body antialiased bg-background'
         )}
       >
         <Header />

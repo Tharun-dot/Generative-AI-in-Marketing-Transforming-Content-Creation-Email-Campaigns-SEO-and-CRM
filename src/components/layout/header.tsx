@@ -40,7 +40,7 @@ export function Header() {
         <Link href="/" className="flex items-center gap-2">
           <Bot className="h-7 w-7 text-primary" />
           <span className="text-xl font-bold font-headline">
-            GenAI Marketing
+            GenAI_Marketing
           </span>
         </Link>
 
@@ -75,7 +75,7 @@ export function Header() {
                 <SheetTitle className="flex items-center gap-2">
                   <Bot className="h-6 w-6 text-primary" />
                   <span className="text-lg font-bold font-headline">
-                    GenAI Marketing
+                    GenAI_Marketing
                   </span>
                 </SheetTitle>
               </SheetHeader>

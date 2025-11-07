@@ -7,7 +7,7 @@ import { ArrowDown } from 'lucide-react';
 
 export function HeroSection() {
   const heroImage = PlaceHolderImages.find(
-    (img) => img.id === 'ai-digital-brain-network'
+    (img) => img.id === 'ai-digital-network'
   );
 
   return (
@@ -15,8 +15,7 @@ export function HeroSection() {
       id="hero"
       className="relative w-full min-h-screen flex items-center justify-center section-padding overflow-hidden"
       style={{
-        backgroundImage:
-          'radial-gradient(circle at 50% 50%, hsl(var(--secondary) / 0.1), transparent 70%)',
+        background: 'animated-gradient(#ffffff, #f5f7fa)',
       }}
     >
       <div className="absolute inset-0 bg-grid-pattern opacity-20 [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
@@ -27,14 +26,14 @@ export function HeroSection() {
             <span className="text-primary">Generative AI</span>
           </h1>
           <div className="text-lg md:text-xl text-muted-foreground max-w-xl [animation-delay:300ms] animate-fade-in-up">
-            <TypingEffect text="Personalization. Automation. Intelligence. We’re shaping how brands communicate in the AI era." />
+            <TypingEffect text="Empowering brands with AI-driven creativity and intelligence. Where personalization meets automation. Building the future of marketing through responsible AI." />
           </div>
           <div className="flex flex-col sm:flex-row gap-4 [animation-delay:600ms] animate-fade-in-up">
             <Button size="lg" asChild>
               <Link href="#join">Join the Initiative</Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="#about">Learn More</Link>
+              <Link href="/Gen_AI_marketing_conference_paper.pdf" target="_blank">Read the Research Paper</Link>
             </Button>
           </div>
         </div>

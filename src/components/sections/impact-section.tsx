@@ -6,21 +6,16 @@ export function ImpactSection() {
     <section
       id="impact"
       className="w-full section-padding bg-card"
-      style={{
-        backgroundImage:
-          'radial-gradient(circle at 10% 20%, hsl(var(--primary) / 0.05), transparent 30%), radial-gradient(circle at 90% 80%, hsl(var(--secondary) / 0.1), transparent 40%)',
-      }}
     >
       <div className="container mx-auto text-center">
         <h2 className="text-3xl md:text-4xl font-bold font-headline mb-4">
-          Why This Matters
+          The Real Impact
         </h2>
-        <p className="max-w-3xl mx-auto text-muted-foreground mb-12">
-          Our initiative bridges innovation and integrity. By combining
-          automation with human insight, we help marketers achieve
-          unprecedented efficiency without sacrificing authenticity. Real-world
-          integrations show how GenAI is redefining strategy, speed, and
-          storytelling.
+        <p className="max-w-3xl mx-auto text-muted-foreground mb-4">
+          By merging automation with human creativity, we enhance speed, personalization, and scalability without losing authenticity. Our AI-driven frameworks are already transforming how marketing teams work, measure, and communicate.
+        </p>
+        <p className="max-w-3xl mx-auto text-muted-foreground mb-12 italic">
+          “AI isn’t replacing creativity — it’s amplifying it.” — Dr. P. Shobha Rani
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
