@@ -63,18 +63,20 @@ export function JoinSection() {
   return (
     <section id="join" className="w-full section-padding bg-card">
       <div className="container mx-auto max-w-2xl text-center">
-        <h2 className="text-3xl md:text-4xl font-bold font-headline mb-4">
-          Join Our AI-Driven Mission
-        </h2>
-        <p className="text-muted-foreground mb-12">
-          We’re looking for developers, designers, and researchers passionate
-          about merging creativity and intelligence. Be part of the revolution.
-        </p>
+        <div className="animate-fade-in-up">
+            <h2 className="text-3xl md:text-4xl font-bold font-headline mb-4">
+              Join Our AI-Driven Mission
+            </h2>
+            <p className="text-muted-foreground mb-12 text-lg">
+              We’re looking for developers, designers, and researchers passionate
+              about merging creativity and intelligence. Be part of the revolution.
+            </p>
+        </div>
 
         <Form {...form}>
           <form
             onSubmit={form.handleSubmit(onSubmit)}
-            className="space-y-6 text-left"
+            className="space-y-6 text-left animate-fade-in-up [animation-delay:200ms]"
           >
             <FormField
               control={form.control}
@@ -131,7 +133,7 @@ export function JoinSection() {
                 </FormItem>
               )}
             />
-            <div className='flex justify-center'>
+            <div className='flex justify-center pt-4'>
                 <FormSubmitButton size="lg">Submit Application</FormSubmitButton>
             </div>
           </form>

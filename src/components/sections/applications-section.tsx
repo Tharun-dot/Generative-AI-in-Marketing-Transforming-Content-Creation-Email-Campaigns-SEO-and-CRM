@@ -77,35 +77,42 @@ export function ApplicationsSection() {
   return (
     <section id="applications" className="w-full section-padding bg-secondary">
       <div className="container mx-auto text-center">
-        <h2 className="text-3xl md:text-4xl font-bold font-headline mb-4">
-          Applications of GenAI in Marketing
-        </h2>
-        <p className="max-w-2xl mx-auto text-muted-foreground mb-12">
-          Explore how Generative AI is revolutionizing key areas of marketing.
-          Click any card to see a live demo.
-        </p>
+        <div className="max-w-3xl mx-auto mb-12 animate-fade-in-up">
+            <h2 className="text-3xl md:text-4xl font-bold font-headline mb-4">
+              Live-Action AI Marketing Suite
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              Explore how Generative AI is revolutionizing key areas of marketing.
+              Click any card to launch an interactive demo and see the technology in action.
+            </p>
+        </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {applicationItems.map((item) => (
-            <Card
+          {applicationItems.map((item, index) => (
+            <div
               key={item.title}
-              className="bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300 cursor-pointer text-left"
-              onClick={() =>
-                openDemo(item.demoType, item.title, item.description, item.icon)
-              }
+              className="animate-fade-in-up"
+              style={{ animationDelay: `${200 + index * 150}ms` }}
             >
-              <CardHeader>
-                <div className="bg-primary/10 text-primary p-3 rounded-lg w-min mb-4">
-                  <item.icon className="h-8 w-8" />
-                </div>
-                <CardTitle className="text-xl font-headline">
-                  {item.title}
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">{item.description}</p>
-              </CardContent>
-            </Card>
+                <Card
+                  className="bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300 cursor-pointer text-left h-full"
+                  onClick={() =>
+                    openDemo(item.demoType, item.title, item.description, item.icon)
+                  }
+                >
+                  <CardHeader>
+                    <div className="bg-primary/10 text-primary p-3 rounded-lg w-min mb-4">
+                      <item.icon className="h-8 w-8" />
+                    </div>
+                    <CardTitle className="text-xl font-headline">
+                      {item.title}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground">{item.description}</p>
+                  </CardContent>
+                </Card>
+            </div>
           ))}
         </div>
       </div>

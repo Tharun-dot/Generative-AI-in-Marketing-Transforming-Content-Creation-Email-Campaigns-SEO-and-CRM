@@ -20,10 +20,10 @@ export const navLinks = [
 ];
 
 export const aboutFeatures = [
-  'AI-assisted content generation with brand tone preservation',
-  'Hyper-personalized campaigns and predictive insights',
-  'SEO and CRM optimization powered by deep learning',
-  'Ethical use of data and bias-free personalization',
+  'AI-assisted content ideation and multi-format generation',
+  'Hyper-personalized campaigns driven by predictive analytics',
+  'Advanced SEO and CRM optimization with deep learning models',
+  'A commitment to the ethical use of data and bias-free algorithms',
 ];
 
 type Application = {
@@ -38,43 +38,43 @@ export const applicationItems: Application[] = [
     title: 'AI Content Creation',
     icon: Pencil,
     description:
-      'Automated blog posts, ad copy, and visuals generated with precision and creativity using transformer models.',
+      'Generate high-quality blog posts, ad copy, and social media content that resonates with your brand’s unique voice.',
     demoType: 'content',
   },
   {
     title: 'Email Intelligence',
     icon: Mail,
     description:
-      'Predict engagement, create adaptive emails, and optimize send time with behavior-based segmentation.',
+      'Optimize email send times, predict open rates, and personalize content for maximum engagement and conversion.',
     demoType: 'email',
   },
   {
-    title: 'SEO Optimization',
+    title: 'Predictive SEO',
     icon: Search,
     description:
-      'AI-driven keyword prediction, semantic indexing, and competitive ranking insights for top-tier search visibility.',
+      'Leverage AI to forecast keyword trends, analyze search intent, and gain a competitive edge in organic search rankings.',
     demoType: 'seo',
   },
   {
-    title: 'Smart CRM',
+    title: 'Smart CRM Enhancement',
     icon: Bot,
     description:
-      'Predictive lead scoring, virtual agents, and AI insights that transform customer relationships.',
+      'Enrich customer profiles with AI-driven insights, predict lead scores, and automate personalized communication.',
     demoType: 'crm',
   },
 ];
 
 export const impactStats = [
-  { label: 'Faster Campaign Deployment', value: '40%' },
-  { label: 'Increase in Engagement', value: '3x' },
-  { label: 'Cost Reduction', value: '60%' },
+  { label: 'Faster Campaign Deployment & Iteration', value: '40%' },
+  { label: 'Increase in Customer Engagement Rates', value: '3x' },
+  { label: 'Reduction in Content Production Costs', value: '60%' },
 ];
 
 export const roadmapItems = [
-    { year: "2025", milestone: "Launch the GenAI Marketing Framework" },
-    { year: "2026", milestone: "Integrate AR/VR Marketing Visualization Tools" },
-    { year: "2027", milestone: "Release GenAI Content Suite for Businesses" },
-    { year: "2028", milestone: "Build Responsible AI Governance Ecosystem" }
+    { year: "2025 Q1", milestone: "Launch GenAI Marketing Framework v1.0" },
+    { year: "2025 Q4", milestone: "Integrate Advanced Predictive Analytics" },
+    { year: "2026 Q3", milestone: "Develop AR/VR Marketing Visualization Tools" },
+    { year: "2027", milestone: "Establish a Responsible AI Governance Ecosystem" }
 ];
 
 type TeamMember = {
@@ -90,32 +90,32 @@ type TeamMember = {
 export const teamMembers: TeamMember[] = [
   {
     name: 'Tharun Kumar H',
-    role: 'AI Developer',
-    bio: 'Designing scalable web systems and front-end experiences for AI-powered marketing.',
+    role: 'Lead AI Developer',
+    bio: 'Architecting scalable web systems and pioneering front-end experiences for AI-powered marketing solutions.',
     social: { linkedin: '#', email: 'tharunmohan282@gmail.com' },
   },
   {
     name: 'Rohit Surya K.S',
-    role: 'AI Researcher',
-    bio: 'Exploring the cognitive and generative aspects of AI for content and personalization.',
+    role: 'AI Research Scientist',
+    bio: 'Exploring the cognitive and generative frontiers of AI to unlock new possibilities in content and personalization.',
     social: { linkedin: '#', email: 'k.s.rohitsurya2005@gmail.com' },
   },
   {
     name: 'Aromal Joseph A',
-    role: 'AI Engineer',
-    bio: 'Building intelligent models for marketing automation and predictive engagement.',
+    role: 'Machine Learning Engineer',
+    bio: 'Building and deploying intelligent models for marketing automation, predictive engagement, and data analysis.',
     social: { linkedin: '#', email: 'arom22003.ad@rmkec.ac.in' },
   },
   {
     name: 'Shakthi Rohith',
     role: 'Data Science Specialist',
-    bio: 'Transforming marketing data into actionable, ethical insights using AI pipelines.',
+    bio: 'Transforming complex marketing data into actionable, ethical insights through advanced AI and data pipelines.',
     social: { linkedin: '#', email: 'iamshakthirohith@gmail.com' },
   },
   {
     name: 'Dr. P. Shobha Rani',
-    role: 'Project Mentor',
-    bio: 'Guiding the project on ethical AI integration and long-term research scalability.',
+    role: 'Project Mentor & AI Ethicist',
+    bio: 'Guiding the initiative on ethical AI integration, responsible innovation, and long-term research strategy.',
     social: { linkedin: '#', email: 'psr.ad@rmkec.ac.in' },
   },
 ];
